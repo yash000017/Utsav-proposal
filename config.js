@@ -48,12 +48,9 @@ const CONFIG = {
 
   // What Utsav confesses, one per bonk. Make them true (or at least funny).
   secrets: [
-    "I reread our chats. For research.",
     "I practised this in the mirror. Twice.",
-    "I laugh at your memes before opening them.",
     "Those long tea breaks at TCS? You were the reason.",
     "I act chill around you. I have never been chill.",
-    "Virat is the king of the chase. I've only ever chased you.",
     "My favourite notification is still your name."
   ],
 
